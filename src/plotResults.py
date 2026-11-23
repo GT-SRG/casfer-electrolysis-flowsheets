@@ -20,22 +20,22 @@ from matplotlib.patches import Patch
 fs0CapEx = {'Centrifuge': 8.828637097824716, 'Dryer': 20.150245355942946, 'Storage Tank': 0.9135857397589863}
 fs0OpEx  = {'Centrifuge': 81.52958456178463, 'Dryer': 182.0412414017419}
 
-fs1CapEx = {'Prep Tank': 0.0640, 'Electrolyzer': 2.2099, 'Receive Tank': 0.0486,
-            'Centrifuge': 2.0066, 'Dryer': 1.8293, 'Storage Tank': 0.5014}
-fs1OpEx  = {'Prep Tank': 8.4585, 'Electrolyzer': 7.1311, 'Receive Tank': 3.6695,
-            'Centrifuge': 25.7035, 'Dryer': 22.4800}
+fs1CapEx = {'Prep Tank': 0.0641, 'Electrolyzer': 2.2099, 'Receive Tank': 0.0488,
+            'Centrifuge': 2.0124, 'Dryer': 1.8309, 'Storage Tank': 0.5020}
+fs1OpEx  = {'Prep Tank': 8.4827, 'Electrolyzer': 7.1515, 'Receive Tank': 3.6998,
+            'Centrifuge': 25.7770, 'Dryer': 22.4800}
 
-fs2CapEx = {'Prep Tank': 0.0654, 'Electrolyzer': 2.2601, 'Receive Tank': 0.0206,
-            'GO Membrane': 0.0350, 'NF': 0.1334, 'GPM': 0.0678,
-            'Storage Tank': 0.5128, 'Post-Treatment': 0.0392}
-fs2OpEx  = {'Prep Tank': 8.4585, 'Electrolyzer': 14.2622, 'Receive Tank': 0.8888,
-            'GO Membrane': 0.1635, 'NF': 0.2382, 'GPM': 0.7550, 'Post-Treatment': 2.1470}
+fs2CapEx = {'Prep Tank': 0.0656, 'Electrolyzer': 2.2601, 'Receive Tank': 0.0207,
+            'GO Membrane': 0.0351, 'NF': 0.1339, 'GPM': 0.0680,
+            'Storage Tank': 0.5134, 'Post-Treatment': 0.0393}
+fs2OpEx  = {'Prep Tank': 8.4827, 'Electrolyzer': 14.3030, 'Receive Tank': 0.8937,
+            'GO Membrane': 0.1642, 'NF': 0.2392, 'GPM': 0.7669, 'Post-Treatment': 2.1610}
 # ---------------------------------------------------------------------------
 
-fs3CapEx = {'Prep Tank': 0.0654, 'Electrolyzer': 2.2601, 'NH3Stripper':  0.1081,
-            'GO Membrane': 0.0348, 'Sparger': 0.0099, 'Storage Tank': 0.5128, 'Post-Treatment': 0.0390}
-fs3OpEx  = {'Prep Tank': 8.4585, 'Electrolyzer': 7.1311, 'NH3Stripper': 2.7758,
-            'GO Membrane': 0.1582, 'Sparger': 22.1403, 'Post-Treatment': 1.8144}
+fs3CapEx = {'Prep Tank': 0.0656, 'Electrolyzer': 2.2601, 'NH3Stripper':  0.1084,
+            'GO Membrane': 0.0349, 'Sparger': 0.0099, 'Storage Tank': 0.5134, 'Post-Treatment': 0.0391}
+fs3OpEx  = {'Prep Tank': 8.4827, 'Electrolyzer': 7.1515, 'NH3Stripper': 2.7844,
+            'GO Membrane': 0.1588, 'Sparger': 15.9547, 'Post-Treatment': 1.8224}
 
 flowsheets = [
     ('FS0',  fs0CapEx, fs0OpEx),
